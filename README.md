@@ -1,8 +1,14 @@
 # Cloudflare Support Case Helper
 
-A responsive troubleshooting application and read-only MCP server for
-collecting Cloudflare evidence and preparing a complete Support case. It runs
-on Cloudflare Workers with Static Assets, Workers AI, and Streamable HTTP MCP.
+[**Project overview**](https://orangecloud.vn/projects/case-helper/) &nbsp; · &nbsp; [Tools](#tools) · [Local development](#local-development) · [Security model](#security-model)
+
+Collect troubleshooting evidence and draft a Cloudflare support case with a browser app and a read-only MCP server.
+
+Tập hợp Ray ID, tên miền và thời điểm phát sinh lỗi theo UTC để soạn yêu cầu hỗ trợ có đủ dữ liệu đối chiếu.
+
+> **Try it** · Start with one failed request. Match its timestamp and Ray ID, then separate observed evidence from possible causes in the draft.
+
+The app runs on Cloudflare Workers with Static Assets, Workers AI and Streamable HTTP MCP.
 
 The browser application can:
 
